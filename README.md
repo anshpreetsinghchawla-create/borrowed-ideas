@@ -1,6 +1,6 @@
 # Borrowed ideas
 
-Small research projects that take a method from another field and try it on market data. Some work better than others. Corrections are welcome.
+Research projects that adapt a method from another field and test it on financial markets. Comments and corrections are welcome.
 
 | Folder | What it does | Data |
 |---|---|---|
